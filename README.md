@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.webp" />
-  <img alt="Victor Teles, software engineer in Brazil" src=".github/readme/hero-light.webp" width="100%" />
-</picture>
-
 Team leader and open-source developer in Brazil. I build tools that help developers work faster: database clients, UI components, code review and planning with AI agents.
 
 [![Website](https://img.shields.io/badge/Website-victormesquita.dev-0ea5e9?style=flat&logo=googlechrome&logoColor=white)](https://victormesquita.dev)
