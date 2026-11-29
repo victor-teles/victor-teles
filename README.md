@@ -71,4 +71,4 @@ Team leader and open-source developer in Brazil. I build tools that help develop
 ## Get in touch
 
 - Blog: https://victormesquita.dev
-- X: https://x.com/engineerdesoft
+- X: https://x.com/victorjs
